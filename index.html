@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -20,322 +20,368 @@
   </head>
   <body>
     <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
-  <div class="container">
-    <a class="navbar-brand text-uppercase" href="#">
-      Aurora Tours
-    </a>
+      <div class="container">
+        <a class="navbar-brand text-uppercase" href="#"> Aurora Tours </a>
 
-    <button
-      class="navbar-toggler"
-      type="button"
-      data-bs-toggle="collapse"
-      data-bs-target="#navbarNav"
-      aria-controls="navbarNav"
-      aria-expanded="false"
-      aria-label="Toggle navigation"
-    >
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item">
-          <a class="nav-link" href="#packages">Packages</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#faq">FAQ</a>
-        </li>
-      </ul>
-    </div>
-  </div>
-</nav>
-<!-- Carousel -->
-<div id="hero-carousel" class="carousel slide" data-bs-ride="carousel">
-
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#hero-carousel"
-      data-bs-slide-to="0" class="active"
-      aria-current="true" aria-label="Slide 1"></button>
-
-    <button type="button" data-bs-target="#hero-carousel"
-      data-bs-slide-to="1" aria-label="Slide 2"></button>
-
-    <button type="button" data-bs-target="#hero-carousel"
-      data-bs-slide-to="2" aria-label="Slide 3"></button>
-  </div>
-
-  <div class="carousel-inner">
-
-    <div class="carousel-item active">
-      <img src="images/aurora.png" class="d-block w-100 c-img"
-        alt="Northern lights">
-      <div class="carousel-caption">
-        <p class="fs-3 text-uppercase">Discover the world</p>
-        <h1 class="display-1 fw-bolder text-capitalize">
-          Aurora Tours
-        </h1>
         <button
-  class="btn btn-primary px-4 py-2 fs-5 mt-3"
-  data-bs-toggle="modal"
-  data-bs-target="#booking-modal"
->
-  Book a tour
-</button>
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#packages">Packages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">FAQ</a>
+            </li>
+          </ul>
+        </div>
       </div>
+    </nav>
+    <!-- Carousel -->
+    <div id="hero-carousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#hero-carousel"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+
+        <button
+          type="button"
+          data-bs-target="#hero-carousel"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+
+        <button
+          type="button"
+          data-bs-target="#hero-carousel"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="images/aurora.png"
+            class="d-block w-100 c-img"
+            alt="Northern lights"
+          />
+          <div class="carousel-caption">
+            <p class="fs-3 text-uppercase">Discover the world</p>
+            <h1 class="display-1 fw-bolder text-capitalize">Aurora Tours</h1>
+            <button
+              class="btn btn-primary px-4 py-2 fs-5 mt-3"
+              data-bs-toggle="modal"
+              data-bs-target="#booking-modal"
+            >
+              Book a tour
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="images/mountains.png"
+            class="d-block w-100 c-img"
+            alt="Mountain landscape"
+          />
+          <div class="carousel-caption">
+            <p class="fs-3 text-uppercase">Explore nature</p>
+            <h2 class="display-1 fw-bolder">Mountain Adventures</h2>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="images/waterfall.png"
+            class="d-block w-100 c-img"
+            alt="Waterfall landscape"
+          />
+          <div class="carousel-caption">
+            <p class="fs-3 text-uppercase">Find your adventure</p>
+            <h2 class="display-1 fw-bolder">Beautiful Destinations</h2>
+          </div>
+        </div>
+      </div>
+
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#hero-carousel"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#hero-carousel"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
     </div>
 
-    <div class="carousel-item">
-      <img src="images/mountains.png" class="d-block w-100 c-img"
-        alt="Mountain landscape">
-      <div class="carousel-caption">
-        <p class="fs-3 text-uppercase">Explore nature</p>
-        <h2 class="display-1 fw-bolder">Mountain Adventures</h2>
-      </div>
-    </div>
-
-    <div class="carousel-item">
-      <img src="images/waterfall.png" class="d-block w-100 c-img"
-        alt="Waterfall landscape">
-      <div class="carousel-caption">
-        <p class="fs-3 text-uppercase">Find your adventure</p>
-        <h2 class="display-1 fw-bolder">Beautiful Destinations</h2>
-      </div>
-    </div>
-
-  </div>
-
-  <button class="carousel-control-prev" type="button"
-    data-bs-target="#hero-carousel" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-
-  <button class="carousel-control-next" type="button"
-    data-bs-target="#hero-carousel" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-
-</div>
-    
     <!-- link to BootStrap JS -->
-     <!-- Overview Section -->
-<section class="overview py-5 bg-light">
-  <div class="container">
-    <div class="row text-center align-items-center g-4">
+    <!-- Overview Section -->
+    <section class="overview py-5 bg-light">
+      <div class="container">
+        <div class="row text-center align-items-center g-4">
+          <div class="col-md-4">
+            <i class="bi bi-airplane-fill fs-1 me-2"></i>
+            Amazing destinations
+          </div>
 
-      <div class="col-md-4">
-        <i class="bi bi-airplane-fill fs-1 me-2"></i>
-        Amazing destinations
+          <div class="col-md-4">
+            <i class="bi bi-wallet-fill fs-1 me-2"></i>
+            Affordable prices
+          </div>
+
+          <div class="col-md-4">
+            <i class="bi bi-patch-check-fill fs-1 me-2"></i>
+            Experienced tour guides
+          </div>
+        </div>
       </div>
+    </section>
+    <!-- Packages Section -->
+    <section id="packages" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">Packages</h2>
 
-      <div class="col-md-4">
-        <i class="bi bi-wallet-fill fs-1 me-2"></i>
-        Affordable prices
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img
+                src="images/aurora.png"
+                class="card-img-top"
+                alt="Northern lights"
+              />
+              <div class="card-body">
+                <h3 class="card-title h5">Aurora Tour</h3>
+                <p class="card-text">
+                  Experience the beautiful northern lights.
+                </p>
+                <button
+                  class="btn btn-primary"
+                  data-bs-toggle="modal"
+                  data-bs-target="#booking-modal"
+                >
+                  Book now
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img
+                src="images/mountains.png"
+                class="card-img-top"
+                alt="Mountain landscape"
+              />
+              <div class="card-body">
+                <h3 class="card-title h5">Mountain Tour</h3>
+                <p class="card-text">Explore beautiful mountains and nature.</p>
+                <button
+                  class="btn btn-primary"
+                  data-bs-toggle="modal"
+                  data-bs-target="#booking-modal"
+                >
+                  Book now
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img
+                src="images/waterfall.png"
+                class="card-img-top"
+                alt="Waterfall landscape"
+              />
+              <div class="card-body">
+                <h3 class="card-title h5">Waterfall Tour</h3>
+                <p class="card-text">Discover breathtaking waterfalls.</p>
+                <button
+                  class="btn btn-primary"
+                  data-bs-toggle="modal"
+                  data-bs-target="#booking-modal"
+                >
+                  Book now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
+    <!-- FAQ Section -->
+    <section id="faq" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5">FAQ</h2>
 
-      <div class="col-md-4">
-        <i class="bi bi-patch-check-fill fs-1 me-2"></i>
-        Experienced tour guides
+        <div class="accordion" id="faq-accordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq-one"
+                aria-expanded="true"
+                aria-controls="faq-one"
+              >
+                How can I book a tour?
+              </button>
+            </h3>
+            <div
+              id="faq-one"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#faq-accordion"
+            >
+              <div class="accordion-body">
+                Click the Book now button and select your tour.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq-two"
+                aria-expanded="false"
+                aria-controls="faq-two"
+              >
+                What should I bring?
+              </button>
+            </h3>
+            <div
+              id="faq-two"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faq-accordion"
+            >
+              <div class="accordion-body">
+                Bring comfortable shoes, warm clothing and a camera.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq-three"
+                aria-expanded="false"
+                aria-controls="faq-three"
+              >
+                Are tour guides included?
+              </button>
+            </h3>
+            <div
+              id="faq-three"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faq-accordion"
+            >
+              <div class="accordion-body">
+                Yes, our tours include experienced tour guides.
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-5">
+      <div class="container">
+        <h2 class="display-6 mb-3">Aurora Tours</h2>
+        <p class="mb-0">Copyright; 2026 Aurora Tours. All rights reserved.</p>
+      </div>
+    </footer>
+    <!-- Booking Modal -->
 
-    </div>
-  </div>
-</section>
-<!-- Packages Section -->
-<section id="packages" class="py-5">
-  <div class="container">
-    <h2 class="text-center mb-5">Packages</h2>
+    <div
+      class="modal fade"
+      id="booking-modal"
+      tabindex="-1"
+      aria-labelledby="booking-modal-label"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="booking-modal-label">
+              Book a tour
+            </h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
 
-    <div class="row g-4">
+          <div class="modal-body">
+            <form>
+              <div class="form-floating mb-3">
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  placeholder="Email address"
+                  required
+                />
+                <label for="email">Email address</label>
+              </div>
 
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="images/aurora.png"
-            class="card-img-top"
-            alt="Northern lights">
-          <div class="card-body">
-            <h3 class="card-title h5">Aurora Tour</h3>
-            <p class="card-text">
-              Experience the beautiful northern lights.
-            </p>
-            <button class="btn btn-primary"
-              data-bs-toggle="modal"
-              data-bs-target="#booking-modal">
-              Book now
+              <div class="form-floating mb-3">
+                <select class="form-select" id="tour">
+                  <option value="aurora">Aurora Tour</option>
+                  <option value="mountains">Mountain Tour</option>
+                  <option value="waterfall">Waterfall Tour</option>
+                </select>
+                <label for="tour">Select a tour</label>
+              </div>
+            </form>
+          </div>
+
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
             </button>
+            <button type="button" class="btn btn-primary">Checkout</button>
           </div>
         </div>
       </div>
-
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="images/mountains.png"
-            class="card-img-top"
-            alt="Mountain landscape">
-          <div class="card-body">
-            <h3 class="card-title h5">Mountain Tour</h3>
-            <p class="card-text">
-              Explore beautiful mountains and nature.
-            </p>
-            <button class="btn btn-primary"
-              data-bs-toggle="modal"
-              data-bs-target="#booking-modal">
-              Book now
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="images/waterfall.png"
-            class="card-img-top"
-            alt="Waterfall landscape">
-          <div class="card-body">
-            <h3 class="card-title h5">Waterfall Tour</h3>
-            <p class="card-text">
-              Discover breathtaking waterfalls.
-            </p>
-            <button class="btn btn-primary"
-              data-bs-toggle="modal"
-              data-bs-target="#booking-modal">
-              Book now
-            </button>
-          </div>
-        </div>
-      </div>
-
     </div>
-  </div>
-</section>
-<!-- FAQ Section -->
-<section id="faq" class="py-5 bg-light">
-  <div class="container">
-    <h2 class="text-center mb-5">FAQ</h2>
-
-    <div class="accordion" id="faq-accordion">
-
-      <div class="accordion-item">
-        <h3 class="accordion-header">
-          <button class="accordion-button" type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#faq-one"
-            aria-expanded="true"
-            aria-controls="faq-one">
-            How can I book a tour?
-          </button>
-        </h3>
-        <div id="faq-one"
-          class="accordion-collapse collapse show"
-          data-bs-parent="#faq-accordion">
-          <div class="accordion-body">
-            Click the Book now button and select your tour.
-          </div>
-        </div>
-      </div>
-
-      <div class="accordion-item">
-        <h3 class="accordion-header">
-          <button class="accordion-button collapsed"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#faq-two"
-            aria-expanded="false"
-            aria-controls="faq-two">
-            What should I bring?
-          </button>
-        </h3>
-        <div id="faq-two"
-          class="accordion-collapse collapse"
-          data-bs-parent="#faq-accordion">
-          <div class="accordion-body">
-            Bring comfortable shoes, warm clothing and a camera.
-          </div>
-        </div>
-      </div>
-
-      <div class="accordion-item">
-        <h3 class="accordion-header">
-          <button class="accordion-button collapsed"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#faq-three"
-            aria-expanded="false"
-            aria-controls="faq-three">
-            Are tour guides included?
-          </button>
-        </h3>
-        <div id="faq-three"
-          class="accordion-collapse collapse"
-          data-bs-parent="#faq-accordion">
-          <div class="accordion-body">
-            Yes, our tours include experienced tour guides.
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-<!-- Footer -->
-<footer class="bg-dark text-white text-center py-5">
-  <div class="container">
-    <h2 class="display-6 mb-3">Aurora Tours</h2>
-    <p class="mb-0">
-      Copyright; 2026 Aurora Tours.
-      All rights reserved.
-    </p>
-  </div>
-</footer>
-     <!-- Booking Modal -->
-
-
-<div class="modal fade" id="booking-modal" tabindex="-1"
-  aria-labelledby="booking-modal-label" aria-hidden="true">
-
-  <div class="modal-dialog">
-    <div class="modal-content">
-
-      <div class="modal-header">
-        <h2 class="modal-title fs-5" id="booking-modal-label">
-          Book a tour
-        </h2>
-        <button type="button" class="btn-close"
-          data-bs-dismiss="modal" aria-label="Close">
-        </button>
-      </div>
-
-      <div class="modal-body">
-        <form>
-          <div class="form-floating mb-3">
-            <input type="email" class="form-control"
-              id="email" placeholder="Email address" required>
-            <label for="email">Email address</label>
-          </div>
-
-          <div class="form-floating mb-3">
-            <select class="form-select" id="tour">
-              <option value="aurora">Aurora Tour</option>
-              <option value="mountains">Mountain Tour</option>
-              <option value="waterfall">Waterfall Tour</option>
-            </select>
-            <label for="tour">Select a tour</label>
-          </div>
-        </form>
-      </div>
-
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary"
-          data-bs-dismiss="modal">Close</button>
-        <button type="button" class="btn btn-primary">
-          Checkout
-        </button>
-      </div>
-
-    </div>
-  </div>
-</div>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
