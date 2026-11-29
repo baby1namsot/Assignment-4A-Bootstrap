@@ -74,6 +74,13 @@
         <h1 class="display-1 fw-bolder text-capitalize">
           Aurora Tours
         </h1>
+        <button
+  class="btn btn-primary px-4 py-2 fs-5 mt-3"
+  data-bs-toggle="modal"
+  data-bs-target="#booking-modal"
+>
+  Book a tour
+</button>
       </div>
     </div>
 
@@ -112,6 +119,52 @@
 </div>
     
     <!-- link to BootStrap JS -->
+     <!-- Booking Modal -->
+<div class="modal fade" id="booking-modal" tabindex="-1"
+  aria-labelledby="booking-modal-label" aria-hidden="true">
+
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 class="modal-title fs-5" id="booking-modal-label">
+          Book a tour
+        </h2>
+        <button type="button" class="btn-close"
+          data-bs-dismiss="modal" aria-label="Close">
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <form>
+          <div class="form-floating mb-3">
+            <input type="email" class="form-control"
+              id="email" placeholder="Email address" required>
+            <label for="email">Email address</label>
+          </div>
+
+          <div class="form-floating mb-3">
+            <select class="form-select" id="tour">
+              <option value="aurora">Aurora Tour</option>
+              <option value="mountains">Mountain Tour</option>
+              <option value="waterfall">Waterfall Tour</option>
+            </select>
+            <label for="tour">Select a tour</label>
+          </div>
+        </form>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary"
+          data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">
+          Checkout
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
